@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use Med50K in your research, please cite it using the metadata below."
+title: "Med50K: A Large-Scale Annotated Healthcare Paraphrase Corpus for Clinical NLP Benchmarking"
+type: dataset
+authors:
+  - family-names: "Debnath"
+    given-names: "Binoy"
+    affiliation: "Department of Computer Science and Engineering, University of Engineering & Management (UEM), Kolkata, India"
+    email: "binoy.debnath@uem.edu.in"
+  - family-names: "Mondal"
+    given-names: "Anupam"
+    affiliation: "Department of Computer Science and Engineering, Institute of Engineering and Management (IEM), Kolkata, India"
+    email: "anupam.mondal@iem.edu.in"
+  - family-names: "Paul"
+    given-names: "Apurba"
+    affiliation: "Department of Computer Science and Engineering, Institute of Engineering and Management (IEM), Kolkata, India"
+    email: "apurba.paul@iem.edu.in"
+repository-code: "https://github.com/binoy0414/Med50K"
+url: "https://github.com/binoy0414/Med50K"
+version: "1.0.0"
+date-released: "2026-12-06"
+license: CC-BY-4.0
+keywords:
+  - clinical NLP
+  - paraphrase detection
+  - electronic health records
+  - negation inversion
+  - UMLS
+  - benchmark corpus
+
